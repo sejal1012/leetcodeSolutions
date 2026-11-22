@@ -6,7 +6,6 @@ class Solution:
         countb = 0
         for l in s:
             if(l == "a"):
-                print(l, counta, countb)
                 counta += 1
                 if(countb>0):
                     return False
